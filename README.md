@@ -186,14 +186,15 @@ the factors that are kept— and a 2.2 GB diffusion prior, which are built with
 The thesis is written in Spanish; cite it with its original title:
 
 ```bibtex
-@mastersthesis{DeLara2026,
-  author  = {De Lara Berumen, Héctor David},
-  title   = {Reconstrucción de imágenes de ultrasonido 2D en modo B desde datos
-             crudos RF de una sola onda plana mediante una red UNet informada
-             por el F-number dependiente de la frecuencia},
-  school  = {Centro de Investigación en Matemáticas (CIMAT)},
-  year    = {2026},
-  address = {Zacatecas, México}
+@article{DeLara2026,
+@unpublished{DeLaraBerumen2026UNetAGFdF,
+  author = {De-Lara-Berumen, Hector David and Mitre-Hernandez, Hugo and
+            Gallegos-Acosta, Alexis Edmundo and Soriano-Garcia, Miguel},
+  title  = {Single plane-wave {B}-mode ultrasound image reconstruction with a
+            {U-Net} informed by the frequency-dependent {F}-number},
+  note   = {Manuscript submitted to Ultrasonics (Elsevier)},
+  year   = {2026},
+  url    = {https://github.com/hectorddlb/UNet-AG_Full}
 }
 ```
 
