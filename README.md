@@ -183,7 +183,7 @@ the factors that are kept— and a 2.2 GB diffusion prior, which are built with
 
 ## Citation
 
-The thesis is written in Spanish; cite it with its original title:
+Cite our work:
 
 ```bibtex
 @article{DeLara2026,
